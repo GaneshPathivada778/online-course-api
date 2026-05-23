@@ -50,7 +50,10 @@ app.UseCors("default");
 //}
 
 app.UseSwagger();
-app.UseSwaggerUI();
+app.UseSwaggerUI(c =>
+{
+    c.SwaggerEndpoint("/swagger/v1/swagger.json", "OnlineCourse API V1");
+});
 
 app.UseHttpsRedirection();
 
