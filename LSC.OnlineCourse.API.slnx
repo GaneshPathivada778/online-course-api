@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LSC.OnlineCourse.API/LSC.OnlineCourse.API.csproj" />
+  <Project Path="LSC.OnlineCourse.Core/LSC.OnlineCourse.Core.csproj" />
+  <Project Path="LSC.OnlineCourse.Data/LSC.OnlineCourse.Data.csproj" />
+  <Project Path="LSC.OnlineCourse.Service/LSC.OnlineCourse.Service.csproj" />
+</Solution>

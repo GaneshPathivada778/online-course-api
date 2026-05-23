@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gan\\source\\repos\\online-course-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A929CEB-A8B6-B359-662D-04280CA121D5}|LSC.OnlineCourse.Data\\LSC.OnlineCourse.Data.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.data\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A929CEB-A8B6-B359-662D-04280CA121D5}|LSC.OnlineCourse.Data\\LSC.OnlineCourse.Data.csproj|solutionrelative:lsc.onlinecourse.data\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|solutionrelative:lsc.onlinecourse.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A929CEB-A8B6-B359-662D-04280CA121D5}|LSC.OnlineCourse.Data\\LSC.OnlineCourse.Data.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.data\\coursecategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A929CEB-A8B6-B359-662D-04280CA121D5}|LSC.OnlineCourse.Data\\LSC.OnlineCourse.Data.csproj|solutionrelative:lsc.onlinecourse.data\\coursecategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75D69B1F-8E7A-23B4-BCB9-0CD5E5C06366}|LSC.OnlineCourse.Service\\LSC.OnlineCourse.Service.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.service\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75D69B1F-8E7A-23B4-BCB9-0CD5E5C06366}|LSC.OnlineCourse.Service\\LSC.OnlineCourse.Service.csproj|solutionrelative:lsc.onlinecourse.service\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.api\\controllers\\coursecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|solutionrelative:lsc.onlinecourse.api\\controllers\\coursecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|solutionrelative:lsc.onlinecourse.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75D69B1F-8E7A-23B4-BCB9-0CD5E5C06366}|LSC.OnlineCourse.Service\\LSC.OnlineCourse.Service.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.service\\icoursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75D69B1F-8E7A-23B4-BCB9-0CD5E5C06366}|LSC.OnlineCourse.Service\\LSC.OnlineCourse.Service.csproj|solutionrelative:lsc.onlinecourse.service\\icoursecategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|c:\\users\\gan\\source\\repos\\online-course-api\\lsc.onlinecourse.api\\lsc.onlinecourse.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8978E209-BB07-413A-341A-559400ADA24F}|LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj|solutionrelative:lsc.onlinecourse.api\\lsc.onlinecourse.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseCategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Data\\CourseCategoryRepository.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.Data\\CourseCategoryRepository.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Data\\CourseCategoryRepository.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.Data\\CourseCategoryRepository.cs",
+              "ViewState": "AgIAAA4AAACA/P////8QwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:07:04.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Data\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.Data\\CourseRepository.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Data\\CourseRepository.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.Data\\CourseRepository.cs",
+              "ViewState": "AgIAAEQAAAAA9jIzMzMFwFwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:06:41.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Service\\ICourseService.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.Service\\ICourseService.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Service\\ICourseService.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.Service\\ICourseService.cs",
+              "ViewState": "AgIAAAcAAACAmJmZmZkuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:06:33.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.API\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAUAAAAAlZmZmZkOwBwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:45:37.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Program.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.API\\Program.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Program.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.API\\Program.cs",
+              "ViewState": "AgIAACMAAAAA9P/////9vykAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:53:39.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.API\\Controllers\\CourseCategoryController.cs",
+              "ViewState": "AgIAAAMAAADgmZmZmRkWwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:34:11.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LSC.OnlineCourse.API",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj",
+              "RelativeToolTip": "LSC.OnlineCourse.API\\LSC.OnlineCourse.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-21T13:30:34.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICourseCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Service\\ICourseCategoryService.cs",
+              "RelativeDocumentMoniker": "LSC.OnlineCourse.Service\\ICourseCategoryService.cs",
+              "ToolTip": "C:\\Users\\gan\\source\\repos\\online-course-api\\LSC.OnlineCourse.Service\\ICourseCategoryService.cs",
+              "RelativeToolTip": "LSC.OnlineCourse.Service\\ICourseCategoryService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAlwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:29:41.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
